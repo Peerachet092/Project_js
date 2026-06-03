@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Energy Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>โปรแกรมคำนวณทางวิทยาศาสตร์</h1>
+        <p class="subtitle">ฟิสิกส์: พลังงานกล (Mechanical Energy)</p>
+
+        <div class="card">
+            <h2>1. พลังงานจลน์ (Kinetic Energy)</h2>
+            <p class="formula">สูตร: E<sub>k</sub> = 1/2 mv<sup>2</sup></p>
+            
+            <div class="input-group">
+                <label for="massKe">มวล / Mass (kg):</label>
+                <input type="number" id="massKe" placeholder="กรอกมวล...">
+            </div>
+            <div class="input-group">
+                <label for="velocity">ความเร็ว / Velocity (m/s):</label>
+                <input type="number" id="velocity" placeholder="กรอกความเร็ว...">
+            </div>
+            
+            <button onclick="calculateKE()">คำนวณพลังงานจลน์</button>
+            <div id="resultKe" class="result"></div>
+        </div>
+
+        <div class="card">
+            <h2>2. พลังงานศักย์โน้มถ่วง (Potential Energy)</h2>
+            <p class="formula">สูตร: E<sub>p</sub> = mgh (g &approx; 9.81 m/s<sup>2</sup>)</p>
+            
+            <div class="input-group">
+                <label for="massPe">มวล / Mass (kg):</label>
+                <input type="number" id="massPe" placeholder="กรอกมวล...">
+            </div>
+            <div class="input-group">
+                <label for="height">ความสูง / Height (m):</label>
+                <input type="number" id="height" placeholder="กรอกความสูง...">
+            </div>
+            
+            <button onclick="calculatePE()" class="btn-secondary">คำนวณพลังงานศักย์</button>
+            <div id="resultPe" class="result"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
